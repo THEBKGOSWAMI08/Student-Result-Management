@@ -1,0 +1,18 @@
+# Dependencies
+student-result-app/node_modules/
+
+# Production Build
+student-result-app/dist/
+
+# Environment Variables
+student-result-app/.env
+student-result-app/.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
